@@ -26,14 +26,14 @@
   <nav><a href="/">Dorasena App</a> / <a href="../" lang="ja">日本語</a></nav>
   <main>
     <h1>Theme Camera Privacy Policy</h1>
-    <p class="updated">Last updated: 2026-12-23</p>
+    <p class="updated">Last updated: 2026-12-24</p>
 
     <p>Provided by: Dorasena App　／　Contact: <code>dorasenaapp@gmail.com</code></p>
     <p>Theme Camera is a party game in which 2 to 4 people pass one iPhone around, take photos to match a theme, and AI judges running on the device comment on them. This policy explains how Theme Camera handles information.</p>
 
     <h2>1. Our approach</h2>
-    <p>Theme Camera <strong>does not send the photos you take outside your device.</strong> The AI that judges the photos also runs on your device. Neither the developer nor any third party collects your photos or what you play.</p>
-    <p>The internet is used only to show ads (see "7. Ads and external transmission"). You can play without a connection (no ads appear then).</p>
+    <p>Theme Camera <strong>does not send the photos you take to the developer's or any third party's servers.</strong> The AI that judges the photos also runs on your device. Neither the developer nor any third party collects your photos or what you play. The exceptions are photos you choose to save to the Photos app yourself (see 3.) and inquiries or feedback you send yourself (see 8.).</p>
+    <p>Judging photos does not use the internet. The internet is used for ads (serving and consent management; see "7. Ads and external transmission") and for getting product information, purchasing, and restoring "No ads" on the App Store (see "5. The "No ads" purchase"). You can play without a connection (then no ads appear, and you cannot purchase or restore). Viewing the public pages or contacting us uses your browser or mail app.</p>
 
     <h2>2. What the app stores on your device</h2>
     <ul>
@@ -41,9 +41,12 @@
       <li><strong>Play history</strong>: Information for looking back, such as themes, the judges' comments, votes, and results. You can view it under "History".</li>
       <li><strong>Names</strong>: Nicknames you enter when you start playing (if you enter any). The device remembers them so they are easy to pick next time.</li>
       <li><strong>Book progress</strong>: The judges you have met and the stickers you have collected.</li>
-      <li><strong>Settings</strong>: Writing (Kanji or Hiragana), sound, BGM, number of rounds, and so on.</li>
+      <li><strong>Settings</strong>: Writing (Kanji or Hiragana), sound, BGM, number of rounds, the number of matches played to the end, and so on.</li>
+      <li><strong>Information for judging and resuming</strong>: Photo descriptions (made by the on-device AI) and internal judgments, used to produce results and to resume judging if the app closes partway.</li>
+      <li><strong>Operation logs</strong>: Processing times, errors, memory status, number of interruptions, and similar records used to investigate problems.</li>
     </ul>
-    <p>All of this exists only on your device and is not sent to the developer or any third party.</p>
+    <p>All of this is stored on your device and is not sent to the developer or any third party. However, whether Hiragana mode is on is used for an ad setting (see "7. Ads and external transmission").</p>
+    <p>When photos are saved, the app sets the storage area for its photos, records, and similar data to be excluded from device backups. We do not guarantee that this data is carried over when you change devices or restore from a backup.</p>
 
     <h2>3. Use of the camera and the Photos app</h2>
     <ul>
@@ -57,12 +60,12 @@
       <li><strong>One at a time</strong>: Open a record in "History" and choose "Delete this entry". The photos of that record are deleted too. This can't be undone.</li>
       <li><strong>Everything</strong>: Deleting the app removes all the photos, records, names, book progress, and settings that the app saved.</li>
       <li><strong>Photos you saved to the Photos app</strong> are data on the Photos app's side. They remain even if you delete a record in Theme Camera or delete the app. To remove them, delete them in the Photos app.</li>
-      <li>Data included in device backups (such as iCloud Backup) follows Apple's settings and specifications.</li>
+      <li>The app's photos, records, and similar data are set to be excluded from device backups, so we do not guarantee that they come back when you change devices or restore from a backup (the "No ads" purchase can be brought back with "Restore purchases"). Data included in backups follows Apple's settings and specifications.</li>
     </ul>
 
     <h2>5. The "No ads" purchase</h2>
     <p>Theme Camera has a one-time in-app purchase, "No ads". The purchase and payment are handled by Apple's App Store. The developer does not receive the card or other details you pay with, or your Apple ID.</p>
-    <p>Whether you have purchased is checked on your device using Apple's StoreKit. A purchase is tied to the same Apple ID, so when you change devices or reinstall the app, you can bring it back with "Restore purchases" in the app.</p>
+    <p>Whether you have purchased is checked on your device using Apple's StoreKit. Getting product information, purchasing, and restoring communicate with the App Store. A purchase is tied to the same Apple ID, so when you change devices or reinstall the app, you can bring it back with "Restore purchases" in the app.</p>
 
     <h2>6. Provision to third parties</h2>
     <p>We do not provide the photos you take, your play history, or your names to third parties. The information sent for ad display is as described in "7. Ads and external transmission" below.</p>
@@ -73,18 +76,19 @@
       <li>A corner of the waiting screen during judging (banner ad)</li>
       <li>When you tap "Watch an ad, play 5 rounds" before starting "5 rounds" (video ad)</li>
     </ul>
-    <p>If you buy "No ads", neither is shown (a 5-round match simply starts). If you have already purchased, the ad mechanism (SDK) is not started at launch, and no ads are loaded and no consent is requested. If you purchase while playing, the ad slot disappears immediately and the loading of new ads stops. An ad mechanism that had already started during that launch may remain in memory until you quit the app, but it will not start from the next launch.</p>
+    <p>If you buy "No ads", neither is shown. "5 rounds" becomes available after you play 3 matches to the end, and after purchase it starts without a video ad. If you have already purchased, the ad mechanism (SDK) is not started at launch, and no ads are loaded and no consent is requested. If you purchase while playing, ads are not shown on waiting screens and matches after the purchase is reflected. An ad that is showing or being prepared at that moment may remain until that screen closes. An ad mechanism that had already started during that launch may remain in memory until you quit the app, but it will not start from the next launch.</p>
     <p><strong>Your photos, play history, and names are not used for ads and are not sent.</strong></p>
+    <p>Ad content is limited to general audiences (G). In Hiragana mode, the app passes a setting to the ad mechanism to treat ads as child-directed and requests ads served with child-directed treatment.</p>
 
     <h3>Information sent externally (disclosure based on the external transmission rules of Japan's Telecommunications Business Act)</h3>
-    <p>When ads are shown, the following components built into the app send information from your device.</p>
+    <p>If you have not bought "No ads", the following components built into the app send information from your device when checking ad consent information at launch and when preparing, loading, and showing ads.</p>
     <table>
       <thead><tr><th>Item</th><th>Details</th></tr></thead>
       <tbody>
         <tr><th scope="row">Recipient</th><td>Google LLC (USA) and its affiliates</td></tr>
         <tr><th scope="row">Components that send</th><td>Google Mobile Ads SDK (Google AdMob), User Messaging Platform SDK (management of ad consent)</td></tr>
-        <tr><th scope="row">Information sent</th><td>Identifiers related to the device or app; your IP address and the approximate region inferred from it; ad-related information such as ad impressions and taps; the device model, OS, and app version; operational information such as launch speed and crashes</td></tr>
-        <tr><th scope="row">Purpose of use</th><td>Serving ads, adjusting how often they are shown, measuring ad effectiveness, preventing fraud, and fixing problems</td></tr>
+        <tr><th scope="row">Information sent</th><td>Identifiers related to the device or app; your IP address and the approximate region inferred from it; ad-related information such as ad impressions and taps; the device model, OS, and app version; operational information such as launch speed and crashes; the child-directed treatment setting in Hiragana mode</td></tr>
+        <tr><th scope="row">Purpose of use</th><td>Serving ads, adjusting how often they are shown, measuring ad effectiveness, preventing fraud, fixing problems, and managing ad consent</td></tr>
       </tbody>
     </table>
     <p>For how the recipient handles information, see Google's Privacy Policy (<a href="https://policies.google.com/privacy?hl=en">https://policies.google.com/privacy?hl=en</a>) and "How Google uses information from sites or apps that use our services" (<a href="https://policies.google.com/technologies/partner-sites?hl=en">https://policies.google.com/technologies/partner-sites?hl=en</a>).</p>
